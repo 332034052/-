@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>梦幻旅程 | 探索世界的每一处美好</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">梦幻旅程</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">首页</a></li>
+                <li><a href="#destinations">热门目的地</a></li>
+                <li><a href="#packages">特惠套餐</a></li>
+                <li><a href="#services">服务</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>探索未知的世界</h1>
+            <p>从热带海岛到雪山之巅，我们要去的地方，就是你的梦想之地。</p>
+            <a href="#destinations" class="btn btn-primary">开始探索</a>
+        </div>
+    </header>
+
+    <!-- 搜索栏 -->
+    <section class="search-section">
+        <div class="container">
+            <form class="search-form">
+                <div class="form-group">
+                    <label>目的地</label>
+                    <input type="text" placeholder="你想去哪里？">
+                </div>
+                <div class="form-group">
+                    <label>出发日期</label>
+                    <input type="date">
+                </div>
+                <div class="form-group">
+                    <label>人数</label>
+                    <select>
+                        <option>1人</option>
+                        <option>2人</option>
+                        <option>3-5人</option>
+                        <option>5人以上</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-secondary">搜索行程</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 热门目的地 -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2 class="section-title">热门目的地</h2>
+            <p class="section-subtitle">精选全球最受欢迎的旅游胜地</p>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1499678329028-101435549a4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                    <div class="card-content">
+                        <h3>意大利 · 威尼斯</h3>
+                        <p>体验水城浪漫，乘坐贡多拉穿梭于古老运河之间。</p>
+                        <div class="card-footer">
+                            <span class="price">¥8,999 起</span>
+                            <a href="#" class="btn-text">查看详情 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                    <div class="card-content">
+                        <h3>印度尼西亚 · 巴厘岛</h3>
+                        <p>阳光、沙滩、海浪，享受最纯粹的热带度假时光。</p>
+                        <div class="card-footer">
+                            <span class="price">¥5,299 起</span>
+                            <a href="#" class="btn-text">查看详情 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1464817739973-0128fe77aaa1?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                    <div class="card-content">
+                        <h3>瑞士 · 阿尔卑斯</h3>
+                        <p>在这里感受大自然的壮丽，滑雪爱好者的天堂。</p>
+                        <div class="card-footer">
+                            <span class="price">¥12,999 起</span>
+                            <a href="#" class="btn-text">查看详情 <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 为什么选择我们 -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">为什么选择我们要</h2>
+            <div class="grid-4">
+                <div class="service-item">
+                    <i class="fas fa-globe-asia"></i>
+                    <h3>全球覆盖</h3>
+                    <p>合作网络遍布全球100+国家。</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-tags"></i>
+                    <h3>价格透明</h3>
+                    <p>无隐形消费，给您最实惠的价格。</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 支持</h3>
+                    <p>全天候客服在线，随时解决您的问题。</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>安全保障</h3>
+                    <p>完善的保险体系，让旅行无后顾之忧。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 订阅区域 -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>订阅我们的周刊</h2>
+            <p>获取最新的旅游资讯和独家优惠。</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="输入您的邮箱地址">
+                <button type="submit" class="btn btn-primary">订阅</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>梦幻旅程</h3>
+                    <p>致力于为每位旅客提供最难忘的旅行体验。探索世界，发现自我。</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#">关于我们</a></li>
+                        <li><a href="#">服务条款</a></li>
+                        <li><a href="#">隐私政策</a></li>
+                        <li><a href="#">帮助中心</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系方式</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 北京市朝阳区建国路88号</p>
+                    <p><i class="fas fa-phone"></i> 400-123-4567</p>
+                    <p><i class="fas fa-envelope"></i> contact@dreamtravel.com</p>
+                </div>
+                <div class="footer-social">
+                    <h4>关注我们</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 梦幻旅程旅行社. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
